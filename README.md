@@ -1,5 +1,9 @@
 # WheelSuture
 
+[Shared file replay](https://loaff123.github.io/wheelsuture/) · Step through two installs and an uninstall to see why a package can lose a file while it remains registered.
+
+[共享文件演示](https://loaff123.github.io/wheelsuture/#zh) · 分步预演安装和卸载，看看为什么一个仍登记为已安装的包会丢失文件。
+
 Offline rehearsal for a declared sequence of Python wheel changes. It explains which retained distributions lose their declared payloads, which operation caused the loss, and whether a conservative repair proposal satisfies the exact desired set.
 
 **Alpha source candidate. No environment is inspected or changed.** WheelSuture reads local digest-pinned wheels and writes deterministic evidence. It does not install packages, import payloads, run entry points, resolve dependencies, download wheels, or execute repairs.
